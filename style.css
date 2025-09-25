@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0faff;
+  margin: 0;
+  color: #004d66;
+}
+
+header {
+  text-align: center;
+  background: #87CEEB;
+  color: white;
+  padding: 1rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+#calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  padding: 1rem;
+}
+
+.day {
+  background: white;
+  padding: 10px;
+  text-align: center;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.day:hover {
+  background: #cceeff;
+}
+
+#schedule {
+  padding: 1rem;
+  background: #e6f7ff;
+  border-top: 2px solid #87CEEB;
+}
+
+.hidden {
+  display: none;
+}
+
+button {
+  background: #87CEEB;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+button:hover {
+  background: #0099cc;
+}
